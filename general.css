@@ -1,0 +1,15 @@
+.bold{
+  font-weight: 700;
+}
+
+a{
+    text-decoration: none;
+}
+
+a:visited {
+    text-decoration: none;
+}
+
+body{
+    background: #f6f4ff;
+}

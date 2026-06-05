@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <link rel="stylesheet" href="portfolio.css">
+    <link rel="stylesheet" href="general.css">
+    <script src="portfolio.js" defer></script>
+    <title>HW2 - ID</title>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <header>
+        <h1>EWD HW2 - ID - Portfolio</h1>
+        <p>Site contents</p>
+    </header>
+    <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About me</a></li>
+          <li><a href="data.html">Data</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="overview.html">Overview</a></li>
+          <li><a href="specificity.html">Specificity</a></li>
+          <li><a href="card.html">Card</a></li>
+          <li><a href="chatbot.html">Chatbot</a></li>
+          <li><a href="portfolio.html" class="bold">Portfolio</a></li>
+        </ul>
+    </nav>
+    <main id="main-content">
+        <section aria-labelledby="project-form-heading">
+            <h2 id="project-form-heading">Add a new project</h2>
+            <form id="project-form" novalidate>
+                <fieldset>
+                    <legend>Project details</legend>
+                    <ol>
+                        <li><label for="project-name">Project name*</label> <input id="project-name" name="name" type="text" required minlength="3" aria-describedby="project-name-error"> <span id="project-name-error" class="error"></span></li>
+                        <li><label for="project-url">Project URL*</label> <input id="project-url" name="url" type="url" required aria-describedby="project-url-error"> <span id="project-url-error" class="error"></span></li>
+                        <li><label for="project-category">Category*</label>
+                            <select id="project-category" name="category" required aria-describedby="project-category-error">
+                                <option value="">-- Select --</option>
+                                <option value="Web">Web</option>
+                                <option value="Mobile">Mobile</option>
+                                <option value="Desktop">Desktop</option>
+                                <option value="Data Science">Data Science</option>
+                                <option value="Other">Other</option>
+                            </select>
+                            <span id="project-category-error" class="error"></span>
+                        </li>
+                        <li><label for="project-date">Release date*</label> <input id="project-date" name="date" type="date" required aria-describedby="project-date-error"> <span id="project-date-error" class="error"></span></li>
+                        <li><label for="project-description">Description*</label> <textarea id="project-description" name="description" required minlength="20" aria-describedby="project-description-error"></textarea> <span id="project-description-error" class="error"></span></li>
+                    </ol>
+                    <p id="required">* = required field</p>
+                </fieldset>
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </form>
+        </section>
+
+        <section aria-labelledby="projects-heading">
+            <h2 id="projects-heading">Submitted projects</h2>
+            <div class="table-wrapper">
+                <table id="projects-table">
+                <thead>
+                    <tr>
+                        <th scope="col">Project</th>
+                        <th scope="col">Link</th>
+                        <th scope="col">Category</th>
+                        <th scope="col">Release date</th>
+                        <th scope="col">Description</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>Ioan-Orlando Mitrut · WD · Semester II</p>
+    </footer>
+</body>
+</html>
