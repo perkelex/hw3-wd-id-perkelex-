@@ -1,0 +1,35 @@
+/* CSS styles */
+body {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    margin: auto;
+    flex-direction: column;
+}
+
+.chat-container {
+    max-width:66.6%;
+    width: auto;
+    height: auto;
+    padding: 0.25rem 0.25rem;
+    background-color: lightgrey;
+    border-radius: 0.25rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 0.5rem;
+    overflow-y: auto;
+}
+
+.message {
+    margin-bottom: 0.125rem;
+}
+
+#chat-form {
+    display: flex;
+    margin-bottom: 0.5rem;
+}
+
+.bold{
+  font-weight: 700;
+}

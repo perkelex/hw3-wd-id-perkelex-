@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap');
+
+#main-content{
+  display: flex;
+  flex-direction: column;
+}
+
+.bold{
+  font-weight: 700;
+}
+
+.italic{
+  font-style: italic;
+}
+
+.indent{
+  margin: 0rem 2rem;
+}
+
+#main-content h2 ~ p{
+  margin: 0rem 2rem;
+}
+
+:root {
+  --table-border-radius: 12px;
+  --very-light-grey-bg: #f7f6ff;
+}
+
+#ps {
+  font-family: 'Open Sans', sans-serif;
+  width: 100%;
+  overflow: hidden;
+  border-bottom-left-radius: var(--table-border-radius);
+  border-bottom-right-radius: var(--table-border-radius);
+}
+
+#ps caption {
+  text-align: left;
+  font-weight: bold;
+}
+
+#ps thead th {
+  background-color: #6221c5;
+  color: white;
+  text-transform: uppercase;
+  padding: 12px;
+  text-align: left;
+  letter-spacing: 2px;
+  border-top-left-radius: var(--table-border-radius);
+  border-top-right-radius: var(--table-border-radius);
+}
+
+#ps tbody th {
+  background-color: #7d33ff;
+  color: white;
+  font-weight: 700;
+  text-align: left;
+  padding: 20px;
+}
+
+#ps td {
+  padding: 12px 12px;
+}
+
+#ps tbody tr:nth-child(even) td {
+  background-color: var(--very-light-grey-bg);
+}
+
+#ps tr:nth-child(1) td:last-child {
+  background-color: rgb(205, 255, 205);
+  color: rgb(15, 99, 15);
+  font-weight: bold;
+}
+
+#ps tr:nth-child(2) td:last-child {
+  background-color: #ffe0e0;
+  color: #921515;
+  font-weight: bold;
+}
+
+/* h1 {
+  color: red;
+  font-style: italic;
+  padding: 10px;
+} */
+
+#projects, #projects th, #projects tr, #projects td{
+  border: 1px solid black;
+}

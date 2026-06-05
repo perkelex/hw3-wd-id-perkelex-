@@ -1,0 +1,35 @@
+Paragraph A is only matched by p tag selector, all its property come from  there.
+
+Paragraph B gets matched for p tag and .info class and gets the properties from both, namely a reunion of the matching styles, the more specific one(class properties) overwriting the more generic one(p) where the same property is defined in both:
+	color:			.info
+	font-size: 		.info
+	font-family:	.info
+	line-height:	p
+	padding: 		.info
+	border-left: 	.info
+
+Paragraph C gets matched by by p and #warning, rules from B also apply here:
+	color:				#warning
+	font-size: 			#warning
+	font-family:		#warning
+	line-height:		p
+	padding: 			#warning
+	font-style: 		#warning
+	text-transform: 	#warning
+	letter-spacing: 	#warning
+	background-color:	#warning
+
+Paragraph D gets matched by p, .info, #warning and #warning.info. Same rules from above apply. Mention: #warning.info will overwrite both #warning and .info because it is more specific.
+	color:				#warning.info
+	font-size: 			#warning.info
+	font-family:		#warning
+	line-height:		p
+	padding: 			#warning
+	font-style: 		#warning.info
+	text-transform: 	#warning
+	letter-spacing: 	#warning.info
+	border:				#warning
+	background-color:	#warning.info
+	border-left: 		.info
+
+Roughly.

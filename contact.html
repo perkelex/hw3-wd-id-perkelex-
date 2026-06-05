@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <link rel="stylesheet" href="style.css">
+    <title>HW2 - ID</title>
+</head>
+<body>
+    <header>
+        <h1>EWD HW2 - ID - Personal Brand Portfolio + CV</h1>
+        <p>Site contents</p>
+    </header>
+    <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About me</a></li>
+          <li><a href="data.html">Data</a></li>
+          <li><a href="contact.html" class="bold">Contact</a></li>
+          <li><a href="overview.html">Overview</a></li>
+          <li><a href="specificity.html">Specificity</a></li>
+          <li><a href="card.html">Card</a></li>
+          <li><a href="chatbot.html">Chatbot</a></li>
+        </ul>
+    </nav>
+    <main id="main-content">
+        <form aria-label="Contact form" action="#">
+            <fieldset>
+                <legend>Details</legend>
+                <ol>
+                    <li><label for="name">Name*: </label><input type="text" id ="name" name="name" required></li>
+                    <li><label for="email">Email*: </label><input type="text" id ="email" name="email" pattern=".*@.*\..*" required></li>
+                    <li><label for="phone">Phone: </label><input type="tel" id ="phone" name="phone" pattern="\d{10}" aria-describedby="phone-help"></li>
+                </ol>
+                <p id="required">* = required field</p>
+                <p id="phone-help">Phone number should consist of 10 digits, colloqial format, no country prefix</p>
+            </fieldset>
+            <fieldset>
+                <legend>Message</legend>
+                <ol>
+                    <li><label for="subject">Subject:</label> <input type="text" id="subject" name="subject" required></li>
+                    <li><label for="message">Message:</label> <input type="text" id="message" name="message" required></li>
+                </ol>
+            </fieldset>
+            <fieldset>
+                <legend>Questionnaire</legend>
+                <label>How did you hear about us?</label>
+                <ol>
+                    <li>
+                        <input type="radio" id="wom" name="question" value="yes" required>
+                        <label for ="wom">Word of mouth</label>
+                    </li>
+                    <li>
+                        <input type="radio" id="google" name="question" value="yes">
+                        <label for ="google">Google</label>
+                    </li>
+                    <li>
+                        <input type="radio" id="other" name="question" value="yes">
+                        <label for ="other">Other</label>
+                    </li>
+                </ol>
+            </fieldset>
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </form>
+    </main>
+    <footer>
+        <p>Ioan-Orlando Mitrut · WD · Semester II</p>
+    </footer>
+</body>
+</html>

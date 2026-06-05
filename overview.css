@@ -1,0 +1,33 @@
+#main-content{
+  padding-bottom: 2rem
+}
+
+.grid{
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+}
+
+.card{
+  padding-bottom: 1rem;
+}
+
+.card > div{
+  padding: 0 1rem;
+}
+
+.contact {
+  border-left: 1px solid black;
+  padding: 0 1rem;
+}
+
+.row{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.25rem;
+}
+
+.bold{
+  font-weight: 700;
+}
